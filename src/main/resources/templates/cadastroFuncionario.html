@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html   lang="pt-br"
+        xmlns="http://www.w3.org/1999/xhtml" 
+        xmlns:th="http://www.thymeleaf.org"
+>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/cadastroFuncionarios.css">
+    <title>Cadastro de Funcionários</title>
+</head>
+<body>
+    <header>
+        <div class="caixar-logo">
+            <img class="logo" src="/img/logo.svg" alt="Logo da Empresa">
+        </div>
+
+        <nav class="caixar-nav">
+
+            <button id="click-menu" class="manu">
+                <img class="img-menu" src="/img/icon-menu.svg" alt="">
+            </button>
+            
+
+            <ul class="nav-lista">
+                <li class="list-liks">
+                    <a href="/index">Home</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/login">Login</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/cadastroFornecedor">Cadastro de Fornecedores</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/relatorio">Relatórios</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/gerenciamentoFuncionario">Gerenciamento de funcionarios</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/estoque">Estoque</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/categoria">Categorias</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/cadastroProduto">Cadastro de produtos</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/usuario">Usuarios</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="container-caixa-login">
+                <h2 class="title-login">Cadastro de Funcionários</h2>
+                <form class="form-funcionario">
+                    <label class="label-campo" for="username">Nome:</label>
+                    <input class="input-campo" type="text" id="username" name="username" required>
+                    
+                    <label class="label-campo" for="sobrenome">Sobrenome:</label>
+                    <input class="input-campo" type="text" id="sobrenome" name="sobrenome" required>
+
+                    <label class="label-campo" for="cpf">CPF:</label>
+                    <input class="input-campo" type="text" id="cpf" name="cpf" required>
+
+                    <label class="label-campo" for="email">Email:</label>
+                    <input class="input-campo" type="text" id="email" name="email" required>
+
+                    <label class="label-campo" for="password">Senha:</label>
+                    <input class="input-campo" type="password" id="password" name="password" required>
+
+                    <button class="button-login" type="submit">Cadastrar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <script src="/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="/jquery-4.0.0.js"></script>
+    <script src="/cadastroFuncionarios.js"></script>
+</body>
+</html>

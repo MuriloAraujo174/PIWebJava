@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../img/fundo-login.svg");
+    color: #000;
+}
+
+header {
+    width: 100vw;
+    height: 120px;
+    background-color: #c2c2c2;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.caixar-logo {
+    float: left;
+    margin-left: 20px;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+    margin: 10px;
+}
+
+.caixar-nav {
+    position: relative;
+    float: right;
+    margin-top: 20px;
+}
+
+.manu {
+    float: right;
+    margin-right: 20px;
+}
+
+#click-menu {
+    cursor: pointer;
+}
+
+.img-menu {
+    width: 50px;
+}
+
+.nav-lista {
+    position: absolute;
+    right: 50px;
+    margin-top: 70px;
+    z-index: 10;
+}
+
+.nav-lista li:nth-child(odd) {
+    background-color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.nav-lista li:nth-child(even) {
+    background-color: #f0f0f0;
+    margin-bottom: 10px;
+}
+
+.list-liks {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.list-liks:hover {
+    background-color: #f0f0f0;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #000;
+    padding: 5px 10px;
+    display: block;
+}
+
+ul li {
+    list-style: none;
+}
+
+/* 
+    Uma area do form de login, onde o usuario possa inserir o nome de usuario e senha, e um botão para enviar as informações.
+*/
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.container-caixa-login {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+   
+
+.title-login {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.label-campo {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-campo {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.button-login {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.paragra-cadastro {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.links-cadastro {
+    color: #007bff;
+    text-decoration: underline;
+}

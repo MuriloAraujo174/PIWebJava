@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("/img/fundo-home.svg");
+    color: #000;
+}
+
+header {
+    width: 100vw;
+    height: 120px;
+    background-color: #c2c2c2;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.caixar-logo {
+    float: left;
+    margin-left: 20px;
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+    margin: 10px;
+}
+
+.caixar-nav {
+    position: relative;
+    float: right;
+    margin-top: 20px;
+}
+
+.manu {
+    float: right;
+    margin-right: 20px;
+}
+
+#click-menu {
+    cursor: pointer;
+}
+
+.img-menu {
+    width: 50px;
+}
+
+.nav-lista {
+    position: absolute;
+    right: 50px;
+    margin-top: 70px;
+    z-index: 10;
+}
+
+.nav-lista li:nth-child(odd) {
+    background-color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.nav-lista li:nth-child(even) {
+    background-color: #f0f0f0;
+    margin-bottom: 10px;
+}
+
+.list-liks {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.list-liks:hover {
+    background-color: #f0f0f0;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #000;
+    padding: 5px 10px;
+    display: block;
+}
+
+ul li {
+    list-style: none;
+}
+
+/* 
+    Lugar para adicionar os styles do section e main
+*/
+
+main {
+    margin-top: 30px;
+}
+
+.img-icon {
+    margin-top: 15px;
+    margin-left: 10px;
+    width: 150px;
+    float: left;
+}
+
+.dados-info {
+    margin-left: 180px;
+}
+
+.caixar-dados {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+} 

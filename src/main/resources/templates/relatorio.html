@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html   lang="pt-br"
+        xmlns="http://www.w3.org/1999/xhtml" 
+        xmlns:th="http://www.thymeleaf.org"
+>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/relatorio.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <header>
+        <div class="caixar-logo">
+            <img class="logo" src="/img/logo.svg" alt="Logo da Empresa">
+        </div>
+
+        <nav class="caixar-nav">
+
+            <button id="click-menu" class="manu">
+                <img class="img-menu" src="/img/icon-menu.svg" alt="">
+            </button>
+            
+
+            <ul class="nav-lista">
+                <li class="list-liks">
+                    <a href="/index">Home</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/login">Login</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/cadastroFornecedor">Cadastro de Fornecedores</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/cadastroFuncionario">Cadastro de funcionarios</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/gerenciamentoFuncionario">Gerenciamento de funcionarios</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/estoque">Estoque</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/categoria">Categorias</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/cadastroProduto">Cadastro de produtos</a>
+                </li>
+                <li class="list-liks">
+                    <a href="/usuario">Usuarios</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="container-caixa-login">
+                <h2 class="title-login">Relatórios</h2>
+                <p>Aqui você pode gerar e visualizar relatórios.</p>
+                <input type="button" value="Gerar Relatório" id="relatorio" class="button-login btn btn-primary">
+            </div>
+        </section>
+    </main>
+
+    <script src="/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="/jquery-4.0.0.js"></script>
+    <script src="/relatorio.js"></script>
+</body>
+</html>
